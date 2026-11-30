@@ -20,16 +20,16 @@ Rscript 99_Supplemental/scripts/run_analysis.R twisst /path/to/Ozcotton
 ## Fresh inference
 
 ```bash
-python 06_TopologyWeightingAndNetworks/Twisst/run_twisst.py /path/to/gene_trees.tre /path/to/new_output --groups /path/to/groups.tsv
+python 02_NuclearPhylogeny/TopologyWeightingAndNetworks/Twisst/run_twisst.py /path/to/gene_trees.tre /path/to/new_output --groups /path/to/groups.tsv
 ```
 
 The headerless group TSV uses C1, C2, G1, G2G3, K, and D5. The R task plots recorded percentages and is separate from this inference wrapper. For network inference, follow the [SNaQ instructions](SNaQ/README.md).
 
 ## Inputs and execution
 
-See [external inputs](../99_Supplemental/docs/INPUTS.md), [methods](../99_Supplemental/docs/METHODS.md), and [software](../99_Supplemental/docs/SOFTWARE.md). Supply the reference files, reads, alignments, metadata, or processed summaries required by this stage. Files under `workflow/` and `historical/` retain research alternatives; configure placeholders and execute the relevant stages individually.
+See [external inputs](../../99_Supplemental/docs/INPUTS.md), [methods](../../99_Supplemental/docs/METHODS.md), and [software](../../99_Supplemental/docs/SOFTWARE.md). Supply the reference files, reads, alignments, metadata, or processed summaries required by this stage. Files under `workflow/` and `historical/` retain research alternatives; configure placeholders and execute the relevant stages individually.
 
-[Back to repository overview](../README.md)
+[Back to repository overview](../../README.md)
 
 ## Desktop artifacts added 2026-11-30
 
@@ -354,4 +354,4 @@ This folder includes 316 files copied from the author's Desktop Ozcotton project
 | [results/desktop/TreeMix/TreeMix.8.5.vertices.gz](results/desktop/TreeMix/TreeMix.8.5.vertices.gz) | Desktop analysis artifact; original filename retained |
 | [results/submission/Fig7_Twisst_snaq_kmer.pdf](results/submission/Fig7_Twisst_snaq_kmer.pdf) | Submission figure snapshot; not independently validated |
 
-See the [complete source and SHA-256 inventory](../99_Supplemental/desktop_artifact_manifest.csv) and [organization notes](../99_Supplemental/docs/DESKTOP_ARTIFACTS.md).
+See the [complete source and SHA-256 inventory](../../99_Supplemental/desktop_artifact_manifest.csv) and [organization notes](../../99_Supplemental/docs/DESKTOP_ARTIFACTS.md).

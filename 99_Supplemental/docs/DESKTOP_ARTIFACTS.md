@@ -8,8 +8,7 @@ On 2026-11-30, existing files from the author's Desktop `Ozcotton` project were 
 - `results/desktop/`: working figures and analysis outputs, retaining their original names. Older figure numbers and files named `final` do not establish which version was submitted.
 - `data/desktop/`: processed trees, tables, coordinate objects, and saved analysis objects. This is not the complete raw dataset.
 - `desktop_scripts/`: original Desktop R scripts for reference. They may contain local paths and differ from the existing portable analysis entry points; they are not replacements for those entry points.
-- `10_MorphologicalPlates/`: the nine-panel figure, legend, and panel/source mapping. Some source identifications are tentative or superseded by later author corrections. The v14 source mapping accompanies the v15 labeled figure; inspect images before reusing panel assignments.
-- TreeMix replicate outputs are retained under `06_TopologyWeightingAndNetworks/results/desktop/TreeMix/`. These are historical results and do not validate a preferred network or establish manuscript inclusion.
+- TreeMix replicate outputs are retained under `02_NuclearPhylogeny/TopologyWeightingAndNetworks/results/desktop/TreeMix/`. These are historical results and do not validate a preferred network or establish manuscript inclusion.
 
 Figure 5 combines nuclear and plastome analyses and is stored under nuclear phylogeny. Figure 7 combines topology/network and k-mer results and is stored under topology/network analyses. The individual analysis sections link to these shared figures.
 
@@ -32,4 +31,6 @@ No inference, statistical analysis, or plotting workflow was rerun. A copied res
 | `04_KmerCity/SNPsOzcotton` | `05_PopulationStructure` |
 | `05_mappingrate` | `01_ReadProcessingAndMapping` |
 | `06_TreeMix/Treemixoutput` | `06_TopologyWeightingAndNetworks` |
-| selected `SlidesScan` figure and metadata | `10_MorphologicalPlates` |
+
+
+After restructuring, SHA256 retains the original source checksum; RepositorySHA256 records the current repository file checksum. Documentation path references in copied scripts may have been updated. Morphological plates were removed at the author's request.

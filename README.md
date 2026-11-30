@@ -8,52 +8,20 @@ One of the earliest described cases of putative homoploid hybrid speciation was 
 
 ## Analyses
 
-The numbered folders group code by analysis type. Each contains a README describing the workflow, input requirements, and main entry points.
+Folders group code, processed data, and saved results by scientific analysis.
 
-### [00_ReferenceGenomesAndSynteny](00_ReferenceGenomesAndSynteny)
+| Folder | Contents |
+| --- | --- |
+| [00_ReferenceGenomesAndSynteny](00_ReferenceGenomesAndSynteny) | Reference preparation, orthology, annotation transfer, GENESPACE and chromosome synteny. |
+| [01_ReadProcessingAndMapping](01_ReadProcessingAndMapping) | Read processing, reference mapping and mapping-bias summaries. |
+| [02_NuclearPhylogeny](02_NuclearPhylogeny) | Gene trees, ASTRAL and discordance summaries; subfolders for topology weighting, network inference and divergence dating. |
+| [03_PlastomePhylogeny](03_PlastomePhylogeny) | Plastome assembly, alignment, trees and saved figures. |
+| [04_SNPsAndPopulationStructure](04_SNPsAndPopulationStructure) | SNP calling/filtering and downstream PCA/LEA population structure. |
+| [07_IntrogressionAndKmers](07_IntrogressionAndKmers) | f3 statistics and k-mer sharing. |
+| [09_SpeciesDistribution](09_SpeciesDistribution) | Distribution records and maps. |
+| [99_Supplemental](99_Supplemental) | Shared runners, input documentation, provenance and sample metadata. |
 
-Reference indexing, annotation transfer, orthology, chromosome synteny, and coordinate chains.
-
-### [01_ReadProcessingAndMapping](01_ReadProcessingAndMapping)
-
-Read trimming and reference-mapping comparisons.
-
-### [02_NuclearPhylogeny](02_NuclearPhylogeny)
-
-Consensus gene sequences, alignment statistics, gene trees, ASTRAL species trees, and PhyParts discordance.
-
-### [03_PlastomePhylogeny](03_PlastomePhylogeny)
-
-Plastome assembly, coding-sequence extraction, alignment, and plastome tree reconstruction.
-
-### [04_SNPCallingAndFiltering](04_SNPCallingAndFiltering)
-
-Reference-specific variant calls, coordinate liftover, merging, and SNP filtering.
-
-### [05_PopulationStructure](05_PopulationStructure)
-
-PLINK PCA, LEA ancestry inference, missingness, and genetic-structure figures.
-
-### [06_TopologyWeightingAndNetworks](06_TopologyWeightingAndNetworks)
-
-Twisst topology weights and SNaQ quartet-based network inference.
-
-### [07_IntrogressionAndKmers](07_IntrogressionAndKmers)
-
-ADMIXTOOLS f3 tests and KmerCity k-mer overlap summaries.
-
-### [08_DivergenceDating](08_DivergenceDating)
-
-MCMCtree input preparation, posterior runs, and dated-tree visualization.
-
-### [09_SpeciesDistribution](09_SpeciesDistribution)
-
-Australian native cotton distribution and Grandicalyx clade maps.
-
-### [99_Supplemental](99_Supplemental)
-
-Shared R runner, package installation helper, external-input instructions, methods, software attribution, validation notes, manuscript figure crosswalk, and earlier workflow notes.
-
+Numbering gaps preserve existing analysis identifiers. Data and saved result files remain alongside their workflows; no analyses were rerun during organization.
 ## Getting started
 
 1. Install the software needed for your analysis; see [software and attribution](99_Supplemental/docs/SOFTWARE.md). The optional R helper is `99_Supplemental/scripts/install_packages.R`.
@@ -80,6 +48,4 @@ Please cite the manuscript when bibliographic details are available and cite the
 
 ## Saved results and figure files
 
-The repository now includes 414 existing Desktop artifacts organized alongside the analysis code. Browse each numbered folder's **Desktop artifacts** section for a linked inventory. See [organization and provenance](99_Supplemental/docs/DESKTOP_ARTIFACTS.md) and the [checksum manifest](99_Supplemental/desktop_artifact_manifest.csv) for source paths and limitations. These outputs were copied and verified, not regenerated.
-
-[10_MorphologicalPlates](10_MorphologicalPlates) contains the nine-panel morphological figure and source-label metadata. The source photos remain external. Manuscript drafts and correspondence are excluded.
+The repository now includes 410 existing Desktop artifacts organized alongside the analysis code. Browse each numbered folder's **Desktop artifacts** section for a linked inventory. See [organization and provenance](99_Supplemental/docs/DESKTOP_ARTIFACTS.md) and the [checksum manifest](99_Supplemental/desktop_artifact_manifest.csv) for source paths and limitations. These outputs were copied and verified, not regenerated.

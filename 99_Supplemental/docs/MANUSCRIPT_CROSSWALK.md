@@ -5,17 +5,16 @@ Based on the supplied 34-page manuscript PDF inspected on 2026-11-01. Figure num
 | Manuscript content | R runner task / code | Primary production source |
 | --- | --- | --- |
 | Fig. 1: native distribution | distribution | 09_SpeciesDistribution/distribution.R |
-| Fig. 2: morphological plate | assembled separately; saved figure and metadata now included | 10_MorphologicalPlates/ |
 | Fig. 3: reference mapping comparison | mapping | 01_ReadProcessingAndMapping/workflow/mapping/ |
 | Fig. 4: orthology and chromosome synteny | synteny (requires external GENESPACE run) | 00_ReferenceGenomesAndSynteny/workflow/ |
 | Fig. 5a: ASTRAL tree and PhyParts pies | phylogeny | 02_NuclearPhylogeny/workflow/03_genetrees/ |
 | Fig. 5b: whole-plastome tree | phylogeny | 03_PlastomePhylogeny/workflow/05_plastometrees/ |
-| Fig. 6: missingness, PCA, LEA | structure | 05_PopulationStructure/workflow/PLINK/ |
-| Fig. 7: topology weights | twisst (recorded values); 06_TopologyWeightingAndNetworks/Twisst/run_twisst.py (new inference) | 06_TopologyWeightingAndNetworks/Twisst/ |
-| Fig. 7: SNaQ network | 06_TopologyWeightingAndNetworks/SNaQ/ | production and workspace SNaQ sources |
+| Fig. 6: missingness, PCA, LEA | structure | 04_SNPsAndPopulationStructure/PopulationStructure/workflow/PLINK/ |
+| Fig. 7: topology weights | twisst (recorded values); 02_NuclearPhylogeny/TopologyWeightingAndNetworks/Twisst/run_twisst.py (new inference) | 02_NuclearPhylogeny/TopologyWeightingAndNetworks/Twisst/ |
+| Fig. 7: SNaQ network | 02_NuclearPhylogeny/TopologyWeightingAndNetworks/SNaQ/ | production and workspace SNaQ sources |
 | Fig. 7: pairwise k-mer sharing | kmer | 07_IntrogressionAndKmers/workflow/KmerCity/ |
 | Fig. S1: alignment summaries | alignment_stats | author-retained 18,784-locus list and AMAS summaries |
-| Fig. S2: dated tree | dating_plot | 08_DivergenceDating/workflow/ |
+| Fig. S2: dated tree | dating_plot | 02_NuclearPhylogeny/DivergenceDating/workflow/ |
 | Fig. S3: Grandicalyx clade maps | distribution_clades | Desktop distribution script |
 | Fig. S4: plastome coding sequences | phylogeny | genefasta/cpdna_gene_extract.py and plastome.sh |
 | Fig. S5: LEA cross entropy | structure | external saved best-run table; production LEA code |

@@ -43,4 +43,4 @@ This folder includes 10 files copied from the author's Desktop Ozcotton project.
 See the [complete source and SHA-256 inventory](../99_Supplemental/desktop_artifact_manifest.csv) and [organization notes](../99_Supplemental/docs/DESKTOP_ARTIFACTS.md).
 
 
-The shared topology/network/k-mer submission figure is [Figure 7](../06_TopologyWeightingAndNetworks/results/submission/Fig7_Twisst_snaq_kmer.pdf).
+The shared topology/network/k-mer submission figure is [Figure 7](../02_NuclearPhylogeny/TopologyWeightingAndNetworks/results/submission/Fig7_Twisst_snaq_kmer.pdf).

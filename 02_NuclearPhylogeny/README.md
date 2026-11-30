@@ -53,3 +53,10 @@ This folder includes 22 files copied from the author's Desktop Ozcotton project.
 | [results/submission/FigS1_genealignment_stat_n18784.png](results/submission/FigS1_genealignment_stat_n18784.png) | Submission figure snapshot; not independently validated |
 
 See the [complete source and SHA-256 inventory](../99_Supplemental/desktop_artifact_manifest.csv) and [organization notes](../99_Supplemental/docs/DESKTOP_ARTIFACTS.md).
+
+## Phylogenomic subanalyses
+
+- [TopologyWeightingAndNetworks](TopologyWeightingAndNetworks/): Twisst topology weighting, SNaQ networks and historical TreeMix replicate outputs.
+- [DivergenceDating](DivergenceDating/): MCMCtree workflows, dated trees, node ages and uncertainty summaries.
+
+Core gene-tree and ASTRAL workflows remain in [workflow](workflow/), processed trees and discordance tables in [data/desktop](data/desktop/), and saved figures in [results](results/).

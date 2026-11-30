@@ -21,4 +21,4 @@ This folder includes 1 files copied from the author's Desktop Ozcotton project. 
 | --- | --- |
 | [data/cottonsample.xlsx](data/cottonsample.xlsx) | Sample metadata workbook; retained as supplied |
 
-See the [complete source and SHA-256 inventory](../99_Supplemental/desktop_artifact_manifest.csv) and [organization notes](../99_Supplemental/docs/DESKTOP_ARTIFACTS.md).
+See the [complete source and SHA-256 inventory](desktop_artifact_manifest.csv) and [organization notes](docs/DESKTOP_ARTIFACTS.md).

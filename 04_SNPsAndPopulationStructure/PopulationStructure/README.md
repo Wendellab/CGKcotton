@@ -17,9 +17,9 @@ Rscript 99_Supplemental/scripts/run_analysis.R structure /path/to/Ozcotton
 
 ## Inputs and execution
 
-See [external inputs](../99_Supplemental/docs/INPUTS.md), [methods](../99_Supplemental/docs/METHODS.md), and [software](../99_Supplemental/docs/SOFTWARE.md). Supply the reference files, reads, alignments, metadata, or processed summaries required by this stage. Files under `workflow/` and `historical/` retain research alternatives; configure placeholders and execute the relevant stages individually.
+See [external inputs](../../99_Supplemental/docs/INPUTS.md), [methods](../../99_Supplemental/docs/METHODS.md), and [software](../../99_Supplemental/docs/SOFTWARE.md). Supply the reference files, reads, alignments, metadata, or processed summaries required by this stage. Files under `workflow/` and `historical/` retain research alternatives; configure placeholders and execute the relevant stages individually.
 
-[Back to repository overview](../README.md)
+[Back to repository overview](../../README.md)
 
 ## Desktop artifacts added 2026-11-30
 
@@ -41,4 +41,4 @@ This folder includes 13 files copied from the author's Desktop Ozcotton project.
 | [results/submission/FigS5_LEA3_crvalues.pdf](results/submission/FigS5_LEA3_crvalues.pdf) | Submission figure snapshot; not independently validated |
 | [results/submission/FigS5_LEA3_crvalues.png](results/submission/FigS5_LEA3_crvalues.png) | Submission figure snapshot; not independently validated |
 
-See the [complete source and SHA-256 inventory](../99_Supplemental/desktop_artifact_manifest.csv) and [organization notes](../99_Supplemental/docs/DESKTOP_ARTIFACTS.md).
+See the [complete source and SHA-256 inventory](../../99_Supplemental/desktop_artifact_manifest.csv) and [organization notes](../../99_Supplemental/docs/DESKTOP_ARTIFACTS.md).
