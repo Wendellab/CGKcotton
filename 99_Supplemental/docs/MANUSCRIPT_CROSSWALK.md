@@ -5,7 +5,7 @@ Based on the supplied 34-page manuscript PDF inspected on 2026-11-01. Figure num
 | Manuscript content | R runner task / code | Primary production source |
 | --- | --- | --- |
 | Fig. 1: native distribution | distribution | 09_SpeciesDistribution/distribution.R |
-| Fig. 2: morphological plate | not included; assembled separately from source photographs | not included |
+| Fig. 2: morphological plate | assembled separately; saved figure and metadata now included | 10_MorphologicalPlates/ |
 | Fig. 3: reference mapping comparison | mapping | 01_ReadProcessingAndMapping/workflow/mapping/ |
 | Fig. 4: orthology and chromosome synteny | synteny (requires external GENESPACE run) | 00_ReferenceGenomesAndSynteny/workflow/ |
 | Fig. 5a: ASTRAL tree and PhyParts pies | phylogeny | 02_NuclearPhylogeny/workflow/03_genetrees/ |

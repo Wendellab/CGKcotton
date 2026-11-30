@@ -1,0 +1,9 @@
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tif binary
+*.xlsx binary
+*.RData binary
+*.rds binary
+*.gz binary

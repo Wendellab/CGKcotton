@@ -450,16 +450,3 @@ sed -i -e 's|\.t1_/path/to/CGK_PROJECT/03_gvcfs_vcf/realignBam/||g' \
 
 seqkit grep -f genelist_n40_outgroup.txt all_renamed.fasta -o extracted.fasta
 ```
-
-
-
-
-
-
-
-
-
-
-
-
-

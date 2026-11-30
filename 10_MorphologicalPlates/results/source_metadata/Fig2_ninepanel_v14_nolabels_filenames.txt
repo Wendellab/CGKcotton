@@ -1,0 +1,13 @@
+Nine panels, 3 columns x 3 rows; no visible panel labels. Positions are row-major.
+
+(a)	Weixuan-5-010.tif	G. australe: shrub habit
+(b)	Weixuan-5-004.tif	G. bickii: low habit
+(c)	Weixuan-9-014.tif	G. bickii: low, sprawling habit
+(d)	Weixuan-7-001.tif	G. rotundifolium-like plant: prostrate habit
+(e)	106-123-011.tif	G. pulchellum: growth habit; slide label Craven et al. 9169
+(f)	Weixuan-4-005.tif	G. enthyle: flowers; slide label 9236
+(g)	Weixuan-5-v2-008.tif	G. sturtianum: flower
+(h)	Weixuan-5-007.tif	Arillate seeds
+(i)	Weixuan-3-002.tif	Green ants joining leaves
+
+Original six-panel version preserved. Staged ant photograph excluded. Source-label identifications retained; prostrate plant identification tentative. Processing follows version 13: crop/resize and mild tonal adjustments, seed denoise/sharpening.

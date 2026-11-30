@@ -77,3 +77,9 @@ Workflow scripts are research templates. Replace `/path/to/` and `SAMPLE_` place
 Validation and its limits are recorded in [VALIDATION.md](99_Supplemental/docs/VALIDATION.md). The full raw-read workflow and network inference were not rerun during repository organization. Private paths, passwords, tokens, and Sentieon license/API configuration are excluded from the current files; earlier Git history has not been rewritten.
 
 Please cite the manuscript when bibliographic details are available and cite the underlying software. Third-party code retains its authorship and licensing; no new blanket license is assigned.
+
+## Saved results and figure files
+
+The repository now includes 414 existing Desktop artifacts organized alongside the analysis code. Browse each numbered folder's **Desktop artifacts** section for a linked inventory. See [organization and provenance](99_Supplemental/docs/DESKTOP_ARTIFACTS.md) and the [checksum manifest](99_Supplemental/desktop_artifact_manifest.csv) for source paths and limitations. These outputs were copied and verified, not regenerated.
+
+[10_MorphologicalPlates](10_MorphologicalPlates) contains the nine-panel morphological figure and source-label metadata. The source photos remain external. Manuscript drafts and correspondence are excluded.
