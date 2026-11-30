@@ -22,30 +22,3 @@ Folders group code, processed data, and saved results by scientific analysis.
 | [99_Supplemental](99_Supplemental) | Shared runners, input documentation, provenance and sample metadata. |
 
 Numbering gaps preserve existing analysis identifiers. Data and saved result files remain alongside their workflows; no analyses were rerun during organization.
-## Getting started
-
-1. Install the software needed for your analysis; see [software and attribution](99_Supplemental/docs/SOFTWARE.md). The optional R helper is `99_Supplemental/scripts/install_packages.R`.
-2. Supply the external input files described in [INPUTS.md](99_Supplemental/docs/INPUTS.md). Raw reads and processed datasets are not bundled here.
-3. Run plotting and summary tasks from the repository root, for example:
-
-```bash
-Rscript 99_Supplemental/scripts/run_analysis.R phylogeny /path/to/Ozcotton
-Rscript 99_Supplemental/scripts/run_analysis.R structure /path/to/Ozcotton
-Rscript 99_Supplemental/scripts/run_analysis.R kmer /path/to/Ozcotton
-```
-
-`CGK_DATA_ROOT` can replace the second argument. An optional third argument sets the output root; by default, outputs and copied working inputs are written under `outputs/<task>/work/`. See the individual analysis READMEs for additional tasks and inference commands.
-
-## Manuscript and reproducibility
-
-The abstract above is from the supplied manuscript draft; final publication details and sequence accessions will be added when available. The [figure crosswalk](99_Supplemental/docs/MANUSCRIPT_CROSSWALK.md) links manuscript analyses to code; figure numbering remains provisional.
-
-Workflow scripts are research templates. Replace `/path/to/` and `SAMPLE_` placeholders, configure software and resources, and supply sample lists before running cluster jobs. Alternative historical runs are retained in labeled subfolders. The combined nuclear/plastome plotting task is in `02_NuclearPhylogeny/phylogeny.R`. The Twisst R task plots recorded draft percentages; fresh inference uses the Twisst wrapper.
-
-Validation and its limits are recorded in [VALIDATION.md](99_Supplemental/docs/VALIDATION.md). The full raw-read workflow and network inference were not rerun during repository organization. Private paths, passwords, tokens, and Sentieon license/API configuration are excluded from the current files; earlier Git history has not been rewritten.
-
-Please cite the manuscript when bibliographic details are available and cite the underlying software. Third-party code retains its authorship and licensing; no new blanket license is assigned.
-
-## Saved results and figure files
-
-The repository now includes 410 existing Desktop artifacts organized alongside the analysis code. Browse each numbered folder's **Desktop artifacts** section for a linked inventory. See [organization and provenance](99_Supplemental/docs/DESKTOP_ARTIFACTS.md) and the [checksum manifest](99_Supplemental/desktop_artifact_manifest.csv) for source paths and limitations. These outputs were copied and verified, not regenerated.
